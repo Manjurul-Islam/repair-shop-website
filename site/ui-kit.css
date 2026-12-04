@@ -314,3 +314,17 @@
 .trk-kv div{border:0!important;box-shadow:-1px 0 0 var(--line),0 -1px 0 var(--line)}
 .ai-card.summary .sum-2{display:grid;justify-items:end;gap:2px}.ai-card.summary .sum-2 small{font-size:13px;font-weight:400;color:var(--text-3,#6B7488);font-variant-numeric:tabular-nums}
 @media (max-width:374px){.hw-chat .hw-body{height:224px!important}}
+
+/* ===== Profile (account) pages: duotone icons, scoped to the account content ===== */
+body[data-page=account] .ic.duo[class*=" i-"]>.duo-b{opacity:0}
+body[data-page=account] .acc-page .ic.duo[class*=" i-"]>.duo-b{opacity:.2}
+body[data-page=account] .acc-page .acc-side nav a.on .ic.duo>.duo-b,body[data-page=account] .acc-page .s-btn.primary .ic.duo>.duo-b{opacity:.3}
+body[data-page=account] .acc-page .s-btn.primary .ic.duo>.duo-b{fill:#fff}
+/* ===== Profile: icon-to-text distance ===== */
+.acc-side nav a,.acc-side nav button{gap:10px!important}
+/* ===== How It Works: softer dot grid ===== */
+.dark .hw{background-image:radial-gradient(rgba(169,196,255,.07) 1px,transparent 1.3px)!important}
+.dark .hw::before{background-image:radial-gradient(rgba(169,196,255,.09) 1px,transparent 1.3px)!important}
+.acc-side nav a,.acc-side nav button{gap:8px!important}
+.acc-page a.back{gap:6px!important}
+.acc-page a.back{gap:4px!important}
